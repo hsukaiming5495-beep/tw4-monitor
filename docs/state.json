@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03 12:46",
- "lastDate": "2026-12-03",
+ "updated": "2026-12-04 19:19",
+ "lastDate": "2026-12-04",
  "stocks": {
   "1727": {
    "name": "中華化",
    "market": "上市",
-   "date": "2026-12-03",
-   "close": 74.5,
+   "date": "2026-12-04",
+   "close": 72.4,
    "setup": "NEUTRAL",
    "dir": 0,
    "score": 28,
-   "atr": 5.36346068398165,
+   "atr": 5.223213492318259,
    "lines": [
     {
      "price": 86.6,
@@ -25,52 +25,60 @@
   "3363": {
    "name": "上詮",
    "market": "上櫃",
-   "date": "2026-12-03",
-   "close": 322,
-   "setup": "NEUTRAL",
+   "date": "2026-12-04",
+   "close": 303,
+   "setup": "WAIT_DOWN",
    "dir": 0,
-   "score": 3,
-   "atr": 30.996765704104888,
+   "score": -24,
+   "atr": 31.104139583356464,
    "lines": [
     {
-     "price": 432,
-     "label": "壓力"
+     "price": 314.38,
+     "label": "空區"
     },
     {
      "price": 231,
-     "label": "支撐"
+     "label": "20日低"
+    },
+    {
+     "price": 499.62,
+     "label": "季線"
     }
    ]
   },
   "3450": {
    "name": "聯鈞",
    "market": "上市",
-   "date": "2026-12-03",
-   "close": 327,
-   "setup": "NEUTRAL",
+   "date": "2026-12-04",
+   "close": 312,
+   "setup": "WAIT_DOWN",
    "dir": 0,
-   "score": 32,
-   "atr": 29.68785484846066,
+   "score": 5,
+   "atr": 30.424436648029406,
    "lines": [
     {
-     "price": 389,
-     "label": "壓力"
+     "price": 312.7,
+     "label": "空區"
     },
     {
      "price": 234,
-     "label": "支撐"
+     "label": "20日低"
+    },
+    {
+     "price": 426.18,
+     "label": "季線"
     }
    ]
   },
   "4979": {
    "name": "華星光",
    "market": "上櫃",
-   "date": "2026-12-03",
-   "close": 334,
+   "date": "2026-12-04",
+   "close": 338.5,
    "setup": "NEUTRAL",
    "dir": 0,
-   "score": 11,
-   "atr": 32.83304132477463,
+   "score": 16,
+   "atr": 32.844966945351835,
    "lines": [
     {
      "price": 410.5,
