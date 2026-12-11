@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-10 01:01",
- "lastDate": "2026-12-09",
+ "updated": "2026-12-11 03:42",
+ "lastDate": "2026-12-10",
  "stocks": {
   "1727": {
    "name": "中華化",
    "market": "上市",
-   "date": "2026-12-09",
-   "close": 67.2,
+   "date": "2026-12-10",
+   "close": 68.3,
    "setup": "SHORT_BOUNCE",
    "dir": -1,
-   "score": -25,
-   "atr": 5.064067072756147,
+   "score": -19,
+   "atr": 4.895205139670177,
    "lines": [
     {
-     "price": 67.2,
+     "price": 68.3,
      "label": "進場"
     },
     {
-     "price": 77.33,
+     "price": 78.09,
      "label": "停損"
     },
     {
-     "price": 57.07,
+     "price": 58.51,
      "label": "T1"
     },
     {
-     "price": 46.94,
+     "price": 48.72,
      "label": "T2"
     }
    ]
@@ -33,27 +33,27 @@
   "3363": {
    "name": "上詮",
    "market": "上櫃",
-   "date": "2026-12-09",
-   "close": 274.5,
+   "date": "2026-12-10",
+   "close": 270.5,
    "setup": "SHORT_BOUNCE",
    "dir": -1,
    "score": -16,
-   "atr": 29.72842370989763,
+   "atr": 29.069250588256523,
    "lines": [
     {
-     "price": 274.5,
+     "price": 270.5,
      "label": "進場"
     },
     {
-     "price": 333.96,
+     "price": 328.64,
      "label": "停損"
     },
     {
-     "price": 215.04,
+     "price": 212.36,
      "label": "T1"
     },
     {
-     "price": 155.59,
+     "price": 154.22,
      "label": "T2"
     }
    ]
@@ -61,27 +61,27 @@
   "3450": {
    "name": "聯鈞",
    "market": "上市",
-   "date": "2026-12-09",
-   "close": 288,
+   "date": "2026-12-10",
+   "close": 291,
    "setup": "SHORT_BOUNCE",
    "dir": -1,
    "score": -24,
-   "atr": 29.452437065129494,
+   "atr": 28.420120130778646,
    "lines": [
     {
-     "price": 288,
+     "price": 291,
      "label": "進場"
     },
     {
-     "price": 346.9,
+     "price": 347.84,
      "label": "停損"
     },
     {
-     "price": 229.1,
+     "price": 234.16,
      "label": "T1"
     },
     {
-     "price": 170.19,
+     "price": 177.32,
      "label": "T2"
     }
    ]
@@ -89,12 +89,12 @@
   "4979": {
    "name": "華星光",
    "market": "上櫃",
-   "date": "2026-12-09",
-   "close": 338.5,
+   "date": "2026-12-10",
+   "close": 329.5,
    "setup": "NEUTRAL",
    "dir": 0,
-   "score": 16,
-   "atr": 33.215339784696575,
+   "score": -3,
+   "atr": 33.557101229615924,
    "lines": [
     {
      "price": 410.5,
