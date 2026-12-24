@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-23 17:28",
- "lastDate": "2026-12-23",
+ "updated": "2026-12-24 17:23",
+ "lastDate": "2026-12-24",
  "stocks": {
   "1727": {
    "name": "中華化",
    "market": "上市",
-   "date": "2026-12-23",
-   "close": 54.4,
+   "date": "2026-12-24",
+   "close": 53.9,
    "setup": "WAIT_DOWN",
    "dir": 0,
    "score": -59,
-   "atr": 4.473044711038138,
+   "atr": 4.246398660134001,
    "lines": [
     {
-     "price": 65.42,
+     "price": 64.8,
      "label": "空區"
     },
     {
@@ -21,7 +21,7 @@
      "label": "20日低"
     },
     {
-     "price": 82.26,
+     "price": 81.23,
      "label": "季線"
     }
    ]
@@ -29,15 +29,15 @@
   "3363": {
    "name": "上詮",
    "market": "上櫃",
-   "date": "2026-12-23",
-   "close": 215.5,
+   "date": "2026-12-24",
+   "close": 218,
    "setup": "WAIT_DOWN",
    "dir": 0,
    "score": -32,
-   "atr": 25.657452413427595,
+   "atr": 24.646205810815644,
    "lines": [
     {
-     "price": 261.52,
+     "price": 258.95,
      "label": "空區"
     },
     {
@@ -45,7 +45,7 @@
      "label": "20日低"
     },
     {
-     "price": 405.08,
+     "price": 397.85,
      "label": "季線"
     }
    ]
@@ -53,55 +53,51 @@
   "3450": {
    "name": "聯鈞",
    "market": "上市",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "close": 248.5,
-   "setup": "SHORT_BOUNCE",
-   "dir": -1,
-   "score": -29,
-   "atr": 27.052375798459156,
+   "setup": "WAIT_DOWN",
+   "dir": 0,
+   "score": -24,
+   "atr": 26.120063235586315,
    "lines": [
     {
-     "price": 248.5,
-     "label": "進場"
+     "price": 279.18,
+     "label": "空區"
     },
     {
-     "price": 308.4,
-     "label": "停損"
+     "price": 216,
+     "label": "20日低"
     },
     {
-     "price": 194.4,
-     "label": "T1"
-    },
-    {
-     "price": 140.29,
-     "label": "T2"
+     "price": 365.5,
+     "label": "季線"
     }
    ]
   },
   "4979": {
    "name": "華星光",
    "market": "上櫃",
-   "date": "2026-12-23",
-   "close": 278.5,
+   "date": "2026-12-24",
+   "close": 269,
    "setup": "SHORT_BOUNCE",
    "dir": -1,
    "score": -29,
-   "atr": 31.454442886437256,
+   "atr": 30.457696964728648,
    "lines": [
     {
-     "price": 278.5,
+     "price": 269,
      "label": "進場"
     },
     {
-     "price": 341.41,
+     "price": 329.92,
      "label": "停損"
     },
     {
-     "price": 215.59,
+     "price": 208.08,
      "label": "T1"
     },
     {
-     "price": 152.68,
+     "price": 147.17,
      "label": "T2"
     }
    ]
