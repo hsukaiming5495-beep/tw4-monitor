@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29 18:12",
- "lastDate": "2026-12-29",
+ "updated": "2026-12-30 17:52",
+ "lastDate": "2026-12-30",
  "stocks": {
   "1727": {
    "name": "中華化",
    "market": "上市",
-   "date": "2026-12-29",
-   "close": 53.5,
+   "date": "2026-12-30",
+   "close": 53.2,
    "setup": "WAIT_DOWN",
    "dir": 0,
    "score": -23,
-   "atr": 3.98235394623309,
+   "atr": 3.840757234682301,
    "lines": [
     {
-     "price": 63.15,
+     "price": 62.1,
      "label": "空區"
     },
     {
@@ -21,7 +21,7 @@
      "label": "20日低"
     },
     {
-     "price": 79.2,
+     "price": 78.22,
      "label": "季線"
     }
    ]
@@ -29,76 +29,60 @@
   "3363": {
    "name": "上詮",
    "market": "上櫃",
-   "date": "2026-12-29",
-   "close": 244,
-   "setup": "WAIT_DOWN",
+   "date": "2026-12-30",
+   "close": 268,
+   "setup": "NEUTRAL",
    "dir": 0,
-   "score": -19,
-   "atr": 23.95004480258547,
+   "score": 8,
+   "atr": 24.132184449516398,
    "lines": [
     {
-     "price": 254.9,
-     "label": "空區"
+     "price": 333,
+     "label": "壓力"
     },
     {
      "price": 193.5,
-     "label": "20日低"
-    },
-    {
-     "price": 383.93,
-     "label": "季線"
+     "label": "支撐"
     }
    ]
   },
   "3450": {
    "name": "聯鈞",
    "market": "上市",
-   "date": "2026-12-29",
-   "close": 273,
-   "setup": "SHORT_BOUNCE",
-   "dir": -1,
-   "score": -11,
-   "atr": 25.631585134589052,
+   "date": "2026-12-30",
+   "close": 274.5,
+   "setup": "NEUTRAL",
+   "dir": 0,
+   "score": 15,
+   "atr": 25.26504334145657,
    "lines": [
     {
-     "price": 273,
-     "label": "進場"
+     "price": 349,
+     "label": "壓力"
     },
     {
-     "price": 324.26,
-     "label": "停損"
-    },
-    {
-     "price": 221.74,
-     "label": "T1"
-    },
-    {
-     "price": 170.47,
-     "label": "T2"
+     "price": 216,
+     "label": "支撐"
     }
    ]
   },
   "4979": {
    "name": "華星光",
    "market": "上櫃",
-   "date": "2026-12-29",
-   "close": 294.5,
-   "setup": "WAIT_DOWN",
+   "date": "2026-12-30",
+   "close": 315,
+   "setup": "NEUTRAL",
    "dir": 0,
-   "score": 0,
-   "atr": 29.580871368755275,
+   "score": 32,
+   "atr": 29.503666272094573,
    "lines": [
     {
-     "price": 294.75,
-     "label": "空區"
+     "price": 367,
+     "label": "壓力"
     },
     {
      "price": 217,
-     "label": "20日低"
-    },
-    {
-     "price": 380.09,
-     "label": "季線"
+     "label": "支撐"
     }
    ]
   }
